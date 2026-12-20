@@ -1,14 +1,14 @@
 # What late deliveries really cost a marketplace
 
-[![What late deliveries cost a marketplace](docs/cover.png)](https://piku020505.github.io/olist-late-deliveries/)
+[![What late deliveries cost a marketplace](docs/cover.png)](https://tanishka9087.github.io/olist-late-deliveries/)
 
 A strategy and ops case on Olist, a Brazilian marketplace (96,470 delivered orders, 2016 to 2018). It asks three questions: how much late deliveries hurt, where they come from, and which fix to fund first.
 
 **Short answer:** Late orders are 7% of deliveries but produce 32% of all 1 and 2 star reviews. The delay happens with the carrier, not the seller: a median of 26 days in transit for late orders against 7 for on-time ones. Most of it came in two waves, and Rio de Janeiro took the worst of both. Fund a peak-season carrier plan first, enforce seller handover deadlines alongside it, and don't pad delivery promises across the board.
 
-[![Play](https://img.shields.io/badge/%E2%96%B6%20PLAY-Parcel_Panic-ffd23f?style=for-the-badge)](https://piku020505.github.io/olist-late-deliveries/) [![Memo](https://img.shields.io/badge/Read_the_memo-1d1530?style=for-the-badge)](memo.md) [![All cases](https://img.shields.io/badge/All_case_files-ffb300?style=for-the-badge)](https://case-files-pravin.vercel.app/)
+[![Play](https://img.shields.io/badge/%E2%96%B6%20PLAY-Parcel_Panic-ffd23f?style=for-the-badge)](https://tanishka9087.github.io/olist-late-deliveries/) [![Memo](https://img.shields.io/badge/Read_the_memo-1d1530?style=for-the-badge)](memo.md) [![All cases](https://img.shields.io/badge/All_case_files-ffb300?style=for-the-badge)](https://case-files-pravin.vercel.app/)
 
-**▶ [Play Parcel Panic](https://piku020505.github.io/olist-late-deliveries/)**: a 3D sorting hub on a map of Brazil. Watch 20 months of real orders roll out in trucks, see late ones turn into a mountain of 1★ reviews, then pull one lever and replay. Every number in it comes from the analysis in this repo. The full chart explorer is [here](https://piku020505.github.io/olist-late-deliveries/evidence.html).
+**▶ [Play Parcel Panic](https://tanishka9087.github.io/olist-late-deliveries/)**: a 3D sorting hub on a map of Brazil. Watch 20 months of real orders roll out in trucks, see late ones turn into a mountain of 1★ reviews, then pull one lever and replay. Every number in it comes from the analysis in this repo. The full chart explorer is [here](https://tanishka9087.github.io/olist-late-deliveries/evidence.html).
 
 [![Parcel Panic gameplay](docs/preview.gif)](https://piku020505.github.io/olist-late-deliveries/)
 
@@ -74,3 +74,9 @@ All four, played as games: **[Case Files](https://case-files-pravin.vercel.app/)
 - [Where to open one delivery kitchen in Bangalore](https://github.com/piku020505/bangalore-kitchen-gap) (Founder's office)
 - [Turning early grocery orders into a weekly habit](https://github.com/piku020505/instacart-habits) (Growth & CRM)
 - [From app reviews to a roadmap: NoiseFit](https://github.com/piku020505/noisefit-review-roadmap) (Product)
+
+---
+
+### Attribution
+- **Original project:** [Pravin Kumar Mahato (`piku020505`)](https://github.com/piku020505/olist-late-deliveries)
+- **Repository organization, security hardening & deployment:** [tanishka9087](https://github.com/tanishka9087)
